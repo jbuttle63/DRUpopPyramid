@@ -1,0 +1,1 @@
+This repository contains the html, css, and javawscript files to create the DRU population projections and estimates pyramid visualization. All data is publically accessible, as are the files needed to power this visualization.
